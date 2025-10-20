@@ -1,0 +1,19 @@
+{
+  "compilerOptions": {
+    "composite": true,
+    "module": "ESNext",
+    "moduleResolution": "Node",
+    "target": "ESNext",
+    "lib": ["ESNext"],
+    "allowJs": false,
+    "resolveJsonModule": true,
+    "isolatedModules": true,
+    "esModuleInterop": true,
+    "strict": true,
+    "skipLibCheck": true,
+    "types": ["electron", "node", "electron-vite/node"],
+    "outDir": "dist-electron"
+  },
+  "include": ["src/main/**/*", "src/preload/**/*"],
+  "exclude": ["src/renderer"]
+}

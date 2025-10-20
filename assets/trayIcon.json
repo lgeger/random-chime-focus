@@ -1,0 +1,5 @@
+{
+  "description": "Tray icon template for macOS and Windows",
+  "sizes": [16, 32, 64],
+  "background": "transparent"
+}
